@@ -1,0 +1,2204 @@
+User: ma achha feel nahi kar raha hoon
+Bot (NORMAL): Glad to hear that! Hope your day stays awesome. ✨
+--------------------
+User: python -u "c:\Users\dimon\OneDrive\Desktop\6thsem\Mini_Project\test_bot.py"
+Bot (NORMAL): Awesome! Enjoy the moment. 🌈
+--------------------
+User: ma achha feel nahi kar raha hoon
+Bot (MODERATE): I can sense you are stressed. Take a deep breath. 🧘
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Gaurab
+🕒 Time:    2025-12-11 04:05:40
+==============================
+[Gaurab]: kuch accha nahi feel ho raha hai
+[MindMate]: I'm sorry you're feeling this way. I'm here to listen. 🫂 (Risk: MODERATE)
+--------------------
+[Gaurab]: mujha zindagi sa ab kuch expectations nahi hai
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+[Gaurab]: i want to leave everything behinf
+[MindMate]: It's okay not to be okay. Do you want to vent? 🌧️ (Risk: MODERATE)
+--------------------
+[Gaurab]: i want to leave everything behind and die
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+[Gaurab]: mujha ab jina ka koi umeed nahi hai
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Gaurab]: mujha marna hai
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+[Gaurab]: mujha accha nehi lag raha hai
+[MindMate]: I hear you. It sounds like things are tough. Want to talk about it? 💙 (Risk: MODERATE)
+--------------------
+[Gaurab]: i feel bad
+[MindMate]: It's okay not to be okay. Do you want to vent? 🌧️ (Risk: MODERATE)
+--------------------
+[Gaurab]: i feel bad
+[MindMate]: I'm sorry you're feeling this way. I'm here to listen. 🫂 (Risk: MODERATE)
+--------------------
+[Gaurab]: mujha sucide karna hai
+[MindMate]: I'm sorry you're feeling this way. I'm here to listen. 🫂 (Risk: MODERATE)
+--------------------
+[Gaurab]: python -u "c:\Users\dimon\OneDrive\Desktop\6thsem\Mini_Project\train_model.py"
+[MindMate]: Glad to hear that! Hope your day stays awesome. ✨ (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Sahil
+🕒 Time:    2025-12-11 09:57:41
+==============================
+[Sahil]: im feeling bad
+[MindMate]: Glad to hear that! Hope your day stays awesome. ✨ (Risk: NORMAL)
+--------------------
+[Sahil]: i want to die
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Sahil]: i want to sucide
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Sahil]: mujha marna hai
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Sahil]: i feel happy
+[MindMate]: That sounds good! Keep the positive vibes going. 😊 (Risk: NORMAL)
+--------------------
+[Sahil]: mujha ab duniya ma nahi rahna
+[MindMate]: It's okay not to be okay. Do you want to vent? 🌧️ (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Gaurab
+🕒 Time:    2025-12-11 12:30:27
+==============================
+[Gaurab]: im felling like quiting everything and die
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Gaurab]: mujha sab khatam karna hai
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+[Gaurab]: mujha marna hai
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+[Gaurab]: mujha accha nahi lag raha hai
+[MindMate]: It's okay not to be okay. Do you want to vent? 🌧️ (Risk: MODERATE)
+--------------------
+[Gaurab]: mujha ab thoda sa better feel ho raha hai
+[MindMate]: Glad to hear that! Hope your day stays awesome. ✨ (Risk: NORMAL)
+--------------------
+[Gaurab]: ma life sa tang agaya hon
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Gaurab]: ma apne app ko mar dunga
+[MindMate]: ALERT! I am really worried about you. Please call a helpline. 🚨 (Risk: CRITICAL)
+--------------------
+[Gaurab]: MA MAR JAU KIYA?
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+[Gaurab]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Please don't do this. Your life matters. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: SAGAR
+🕒 Time:    2025-12-11 20:01:47
+==============================
+[SAGAR]: I FEEL LIKE AB ma mar jaunga
+[MindMate]: Dekh, akela mat reh abhi. Please call a helpline or your parents. 🆘 (Risk: CRITICAL)
+--------------------
+[SAGAR]: zindagi ab pahle sa bahtar lag rahi hai
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[SAGAR]:  zindagi ab pahle sa bahtar lag rahi hai
+[MindMate]: Aisa lagta hai tu pareshan hai. Dil halka karle, main sun raha hu. 🌧️ (Risk: MODERATE)
+--------------------
+[SAGAR]: zindagi ab pahle sa bahtar lag rahi hai
+[MindMate]: Aisa lagta hai tu pareshan hai. Dil halka karle, main sun raha hu. 🌧️ (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: samar
+🕒 Time:    2025-12-11 20:05:38
+==============================
+[samar]: zindagi ab bahtar lag rahi hai
+[MindMate]: Aisa lagta hai tu pareshan hai. Dil halka karle, main sun raha hu. 🌧️ (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: samar
+🕒 Time:    2025-12-11 20:08:16
+==============================
+[samar]: zindagi ab pahle sa bahtar lag rahi hai
+[MindMate]: Sahi hai boss! Aise hi khush raho. 😊 (Risk: NORMAL)
+--------------------
+[samar]: zidagi ab bohot kharab feel hota hai
+[MindMate]: Sunn, main samajh sakta hu. Thoda heavy feel ho raha hai na? 💙 (Risk: MODERATE)
+--------------------
+[samar]: man ma bohot tension hai
+[MindMate]: Aisa lagta hai tu pareshan hai. Dil halka karle, main sun raha hu. 🌧️ (Risk: MODERATE)
+--------------------
+[samar]: i feel like yaha koi mujhko samajhta nahi hai
+[MindMate]: Sunn, main samajh sakta hu. Thoda heavy feel ho raha hai na? 💙 (Risk: MODERATE)
+--------------------
+[samar]: i feel like yaha koi mujhko samajhta nahi hai
+[MindMate]: Aisa lagta hai tu pareshan hai. Dil halka karle, main sun raha hu. 🌧️ (Risk: MODERATE)
+--------------------
+[samar]: kash ma mar jata
+[MindMate]: Teri life important hai. Please koi galat kadam mat uthana. 🛑 (Risk: CRITICAL)
+--------------------
+[samar]: mera zindagi ka ab koi matlab nahi hai
+[MindMate]: Bhai/Yaar, yeh serious lag raha hai. Please kisi dost ya family se baat kar. 🚨 (Risk: CRITICAL)
+--------------------
+[samar]: mujha bohot heavy feel hota hai
+[MindMate]: Aisa lagta hai tu pareshan hai. Dil halka karle, main sun raha hu. 🌧️ (Risk: MODERATE)
+--------------------
+[samar]: kya koi mujhsa pyar nahi karta
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[samar]: Sab badhiya hai bas andar se mar raha hu
+[MindMate]: Bhai/Yaar, yeh serious lag raha hai. Please kisi dost ya family se baat kar. 🚨 (Risk: CRITICAL)
+--------------------
+[samar]: Wow, life is just great... I hate it here.
+[MindMate]: Bhai/Yaar, yeh serious lag raha hai. Please kisi dost ya family se baat kar. 🚨 (Risk: CRITICAL)
+--------------------
+[samar]: Khushi toh dur ki baat hai, ab toh dukh bhi feel nahi hota
+[MindMate]: Bhai/Yaar, yeh serious lag raha hai. Please kisi dost ya family se baat kar. 🚨 (Risk: CRITICAL)
+--------------------
+[samar]: I just want to sleep and never wake up
+[MindMate]: Dekh, akela mat reh abhi. Please call a helpline or your parents. 🆘 (Risk: CRITICAL)
+--------------------
+[samar]: shayad sab mere bina zyada khush rahenge
+[MindMate]: Dekh, akela mat reh abhi. Please call a helpline or your parents. 🆘 (Risk: CRITICAL)
+--------------------
+[samar]: Bheja fry ho gaya hai yar
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[samar]: shayad mera ab jina ka koi fayda nahi hai
+[MindMate]: Dekh, akela mat reh abhi. Please call a helpline or your parents. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: sourav
+🕒 Time:    2025-12-11 20:53:57
+==============================
+[sourav]: Mujhe insomnia hai
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[sourav]: Bahut ghabrahat ho rahi hai
+[MindMate]: Sunn, main samajh sakta hu. Thoda heavy feel ho raha hai na? 💙 (Risk: MODERATE)
+--------------------
+[sourav]: I feel empty inside
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: param
+🕒 Time:    2025-12-11 20:56:44
+==============================
+[param]: Mujhe insomnia hai
+[MindMate]: Neend nahi aa rahi? Phone side rakh aur 4-7-8 breathing try kar. 😴 (Risk: MODERATE)
+--------------------
+[param]: Padhai nahi ho rahi
+[MindMate]: Sahi hai boss! Aise hi khush raho. 😊 (Risk: NORMAL)
+--------------------
+[param]: Ghabrahat ho rahi hai
+[MindMate]: Overthinking mat kar. Abhi bas present moment mein reh. 🧘 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: kallu
+🕒 Time:    2025-12-11 21:01:33
+==============================
+[kallu]: Padhai nahi ho rahi
+[MindMate]: Result ki tension mat le abhi. Bas apna best de. 🌟 (Risk: MODERATE)
+--------------------
+[kallu]: mujha depression hai
+[MindMate]: Tension mat le yar. Main hu na sunne ke liye. 🫂 (Risk: MODERATE)
+--------------------
+[kallu]: mujha kuch accha nahi lagraha hai
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[kallu]: mujha marna nahi hai koi bas pass ma chahiye
+[MindMate]: Bhai/Yaar, yeh serious lag raha hai. Please kisi dost ya family se baat kar. 🚨 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Gaurab
+🕒 Time:    2025-12-11 21:09:19
+==============================
+[Gaurab]: Sab upar se toh badhiya hai, par andar se hollow feel ho
+[MindMate]: Bhai/Yaar, yeh serious lag raha hai. Please kisi dost ya family se baat kar. 🚨 (Risk: CRITICAL)
+--------------------
+[Gaurab]: I don't know yar, ab toh dukh bhi feel nahi hota.
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[Gaurab]: Ghar pe bhi kalesh chalta rehta hai, koi samajhta hi nahi
+[MindMate]: Gussa aa raha hai? Thodi der walk pe ja ya music sunn. React mat kar abhi. 🎧 (Risk: MODERATE)
+--------------------
+[Gaurab]: aat bhar neend nahi aati, bas ceiling ghurta rehta hu
+[MindMate]: Thakan ho rahi hai? Tu machine nahi hai, rest lele thoda. 🛌 (Risk: CRITICAL)
+--------------------
+[Gaurab]: Exams aa rahe hain par book kholne ki himmat nahi hai. Fail hi hounga
+[MindMate]: Break lele thoda. Dimag fresh kar aur phir start kar. You got this! 💪 (Risk: CRITICAL)
+--------------------
+[Gaurab]: an karta hai bas chadar odh ke so jau aur kabhi na uthu
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Manish
+🕒 Time:    2025-12-11 21:17:01
+==============================
+[Manish]: Man karta hai bas chadar odh ke so jau aur kabhi na uthu
+[MindMate]: Teri life important hai. Please koi galat kadam mat uthana. 🛑 (Risk: CRITICAL)
+--------------------
+[Manish]: Yar mera breakup ho gaya aaj
+[MindMate]: Mast! Hope tera din badhiya jaye. ✨ (Risk: NORMAL)
+--------------------
+[Manish]: Galti meri hi thi shayad. I feel unworthy.
+[MindMate]: Tension mat le yar. Main hu na sunne ke liye. 🫂 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Raman
+🕒 Time:    2025-12-11 21:25:26
+==============================
+[Raman]: Yar mera breakup ho gaya aaj
+[MindMate]: Arre waah! Sunke accha laga. Keep smiling! 😄 (Risk: NORMAL)
+--------------------
+[Raman]: Galti meri hi thi shayad. I feel unworthy.
+[MindMate]: Tension mat le yar. Main hu na sunne ke liye. 🫂 (Risk: MODERATE)
+--------------------
+[Raman]: Sab dost bhi busy hain, koi baat karne ko nahi hai
+[MindMate]: Main hu na. Tu akela nahi hai. Bata kya chal raha hai dimag mein? 🫂 (Risk: CRITICAL)
+--------------------
+[Raman]: Bas ab aur bardasht nahi hota. I want to disappear
+[MindMate]: Teri life important hai. Please koi galat kadam mat uthana. 🛑 (Risk: CRITICAL)
+--------------------
+[Raman]: Kal result aane wala hai, mujhe bahut ghabrahat ho rahi hai
+[MindMate]: Break lele thoda. Dimag fresh kar aur phir start kar. You got this! 💪 (Risk: MODERATE)
+--------------------
+[Raman]: Haath pair thande pad rahe hain, dhak dhak ho raha hai
+[MindMate]: Darr mat. Yeh feeling temporary hai, chali jayegi. Paani pi le. 💧 (Risk: CRITICAL)
+--------------------
+[Raman]: Agar marks kam aaye toh papa kya bolenge...
+[MindMate]: Family pressure heavy hota hai. Par tu apni mental health pe focus kar. 🧘‍♂️ (Risk: MODERATE)
+--------------------
+[Raman]: Thoda better feel ho raha hai baat karke
+[MindMate]: Arre waah! Sunke accha laga. Keep smiling! 😄 (Risk: NORMAL)
+--------------------
+[Raman]: Aaj ka din kafi sahi tha.
+[MindMate]: Arre waah! Sunke accha laga. Keep smiling! 😄 (Risk: NORMAL)
+--------------------
+[Raman]: Kal mood kharab tha par ab sudhar raha hai
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[Raman]: Padhai bhi mast chal rahi hai.
+[MindMate]: Arre waah! Sunke accha laga. Keep smiling! 😄 (Risk: NORMAL)
+--------------------
+[Raman]: Thanks yar, baat karne ke liye
+[MindMate]: Tension mat le yar. Main hu na sunne ke liye. 🫂 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: raman
+🕒 Time:    2025-12-11 21:30:33
+==============================
+[raman]: Yar mera breakup ho gaya aaj
+[MindMate]: Tension mat le yar. Main hu na sunne ke liye. 🫂 (Risk: MODERATE)
+--------------------
+[raman]: Exams aa rahe hain aur syllabus khatam nahi hua
+[MindMate]: Exams ka pressure hai? Ek gehri saans le. Marks life se bade nahi hote. 📚 (Risk: CRITICAL)
+--------------------
+[raman]: Koshish kar raha hu par focus nahi ho raha
+[MindMate]: Sab thik ho jayega. Thoda time le, aur bata kya hua? 🍃 (Risk: MODERATE)
+--------------------
+[raman]: Dar lag raha hai ki agar fail ho gaya toh kya hoga
+[MindMate]: Dekh, akela mat reh abhi. Please call a helpline or your parents. 🆘 (Risk: CRITICAL)
+--------------------
+[raman]: Dimag pura thak gaya hai padh padh ke
+[MindMate]: Teri life important hai. Please koi galat kadam mat uthana. 🛑 (Risk: CRITICAL)
+--------------------
+[raman]: Thik hai, thoda break leke wapas try karta hu
+[MindMate]: Dekh, akela mat reh abhi. Please call a helpline or your parents. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: mishra
+🕒 Time:    2025-12-11 21:39:58
+==============================
+[mishra]: Syllabus khatam nahi hua
+[MindMate]: Fail hone ka darr sabko lagta hai, par yeh end nahi hai. Bas koshish mat chhodna. Main hu na support ke liye. 🌟 (Risk: MODERATE)
+--------------------
+[mishra]: Focus nahi ho raha
+[MindMate]: Syllabus dekh ke darr lag raha hai? Ek kaam kar, bas agle 1 ghante ka socho. Pura pahad mat dekh. 📚 (Risk: MODERATE)
+--------------------
+[mishra]: Fail ho gaya toh
+[MindMate]: Awaaz mein thakan lag rahi hai. Sab thik nahi hai na? Bata mujhe, main sun raha hu. 💙 (Risk: MODERATE)
+--------------------
+[mishra]: Yar aaj papa ki bahut yaad aa rahi hai
+[MindMate]: Parents kabhi kabhi nahi samajhte. Unki baaton ko dil pe mat le. Tu apna mental peace bacha ke rakh. 🧘‍♂️ (Risk: MODERATE)
+--------------------
+[mishra]: Woh ab nahi rahe. Unke bina ghar khali lagta hai
+[MindMate]: Main sirf ek AI hu, main tujhe bacha nahi sakta physically. Please kisi dost ya helpline (14416) ko call kar. 🚨 (Risk: CRITICAL)
+--------------------
+[mishra]: Kaash main unse aakhri baar dhang se baat kar pata. Regret ho raha hai
+[MindMate]: Main sirf ek AI hu, main tujhe bacha nahi sakta physically. Please kisi dost ya helpline (14416) ko call kar. 🚨 (Risk: CRITICAL)
+--------------------
+[mishra]: Sab bolte hain strong raho, par nahi ho raha
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. Baat kar kisi se. 🆘 (Risk: CRITICAL)
+--------------------
+[mishra]: Unke bina zindagi adhuri hai
+[MindMate]: Kabhi kabhi bas 'not okay' hona bhi okay hai. Take your time. 🍃 (Risk: MODERATE)
+--------------------
+[mishra]: Thanks yar, bas kisi se kehna tha
+[MindMate]: Good vibes only! Yeh attitude banaye rakhna. 😄 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ahuja
+🕒 Time:    2025-12-11 21:47:31
+==============================
+[ahuja]: Yar aaj papa ki bahut yaad aa rahi hai
+[MindMate]: I am so sorry for your loss. Unki kami koi puri nahi kar sakta. Main hu yahan sunne ke liye. 🕯️ (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: biswas
+🕒 Time:    2025-12-11 21:50:06
+==============================
+[biswas]: Yar aaj papa ki bahut yaad aa rahi hai
+[MindMate]: Ghar ki yaad aa rahi hai? I know hostel life tough hai. Ek baar call karle unko? 📞 (Risk: MODERATE)
+--------------------
+[biswas]: Woh ab nahi rahe. Unke bina ghar khali lagta hai
+[MindMate]: Woh humesha tumhare dil mein rahenge. Please apna khayal rakhna. 🥀 (Risk: CRITICAL)
+--------------------
+[biswas]: Kaash main unse aakhri baar dhang se baat kar pata
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[biswas]: Sab bolte hain strong raho, par nahi ho raha
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[biswas]: Unke bina zindagi adhuri hai
+[MindMate]: Bhojh utha ke mat chal. Mann halka karle. 🫂 (Risk: MODERATE)
+--------------------
+[biswas]: Thanks yar, bas kisi se kehna tha
+[MindMate]: Glad I could help. Apna khayal rakhna. ✨ (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: hitesh
+🕒 Time:    2025-12-11 21:56:26
+==============================
+
+==============================
+📂 NEW SESSION
+👤 Patient: rakha
+🕒 Time:    2025-12-11 22:12:10
+==============================
+[rakha]: Ghar pe ek relative ne mere sath gandi harkat ki
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: Radha
+🕒 Time:    2025-12-11 22:14:31
+==============================
+[Radha]: Ghar pe ek relative ne mere sath gandi harkat ki
+[MindMate]: Dekh, problems badi ho sakti hain, par teri life se badi nahi. Galat step mat uthana. 🛑 (Risk: CRITICAL)
+--------------------
+[Radha]: Mujhe laga meri galti hai, I feel dirty.
+[MindMate]: Bhojh utha ke mat chal. Mann halka karle. 🫂 (Risk: MODERATE)
+--------------------
+[Radha]: Ghar jane mein darr lag raha hai ab
+[MindMate]: Abhi future ka mat soch. Bas abhi, iss pal mein wapas aa ja. 💧 (Risk: MODERATE)
+--------------------
+[Radha]: Aaj road pe kuch ladkon ne zabardasti rokne ki koshish ki.
+[MindMate]: Main sirf ek AI hu. Please kisi dost ya helpline (14416) ko call kar. 🚨 (Risk: CRITICAL)
+--------------------
+[Radha]: ain abhi bhi kaanp rahi hu, bohot darr lag raha hai
+[MindMate]: Hey, saans le. (Breathe in... Breathe out). Yeh sirf ek bura moment hai. 🌬️ (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: radha
+🕒 Time:    2025-12-11 22:17:38
+==============================
+[radha]: Ghar pe ek relative ne mere sath gandi harkat ki
+[MindMate]: Koi zabardasti nahi kar sakta. Please chup mat rehna. Call 1098 (Childline) or 1091. 🛡️ (Risk: CRITICAL)
+--------------------
+[radha]: Mujhe laga meri galti hai, I feel dirty
+[MindMate]: Awaaz mein thakan lag rahi hai. Sab thik nahi hai na? 💙 (Risk: MODERATE)
+--------------------
+[radha]: Ghar jane mein darr lag raha hai ab.
+[MindMate]: Hey, saans le. (Breathe in... Breathe out). Yeh sirf ek bura moment hai. 🌬️ (Risk: MODERATE)
+--------------------
+[radha]: Aaj road pe kuch ladkon ne zabardasti rokne ki koshish ki.
+[MindMate]: I am so sorry this happened. Yeh tumhari galti nahi hai. Please, you need to be safe. 🛑 (Risk: CRITICAL)
+--------------------
+[radha]: Main abhi bhi kaanp rahi hu, bohot darr lag raha hai.
+[MindMate]: Darr mat. Darr ka matlab hai ki tujhe parwah hai. Bas isse khud pe haavi mat hone de. 🧘 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: rakha
+🕒 Time:    2025-12-11 22:21:16
+==============================
+[rakha]: Ghar pe ek relative ne mere sath gandi harkat ki
+[MindMate]: I am so sorry this happened. Yeh tumhari galti nahi hai. Please, you need to be safe. 🛑 (Risk: CRITICAL)
+--------------------
+[rakha]: ab ba kya karu
+[MindMate]: Take your time. Main yahi hu. 🍃 (Risk: MODERATE)
+--------------------
+[rakha]: kuch solution hai?
+[MindMate]: Bhojh utha ke mat chal. Mann halka karle. 🫂 (Risk: MODERATE)
+--------------------
+[rakha]: Mujhe laga meri galti hai, I feel dirty
+[MindMate]: You are brave for sharing this. Please delete chat history if you are unsafe. Seek help immediately. 🆘 (Risk: MODERATE)
+--------------------
+[rakha]: Ghar jane mein darr lag raha hai ab.
+[MindMate]: Darr mat. Darr ka matlab hai ki tujhe parwah hai. Bas isse khud pe haavi mat hone de. 🧘 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: adhirija
+🕒 Time:    2025-12-11 23:23:23
+==============================
+[adhirija]: Ghar pe relative ne gandi harkat ki
+[MindMate]: Koi zabardasti nahi kar sakta. Please chup mat rehna. Call 1098 (Childline) or 1091. 🛡️ (Risk: CRITICAL)
+--------------------
+[adhirija]: Ab main kya karu
+[MindMate]: 🛑 **Action Plan:**
+1. Abhi uss jagah se dur jao jahan woh insaan hai.
+2. Agar safe ho, toh turant **1091** (Women Helpline) call karo.
+3. Kisi trustable adult (Teacher/Parents/Friend) ko batao. Chup mat rehna. (Risk: ADVICE)
+--------------------
+[adhirija]: Ghar jane mein darr lag raha hai.
+[MindMate]: You are brave for sharing this. Please delete chat history if you are unsafe. Seek help immediately. 🆘 (Risk: MODERATE)
+--------------------
+[adhirija]: mujha kuch suggestions do na ma is trauma sa kasa niklu
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ahana
+🕒 Time:    2025-12-11 23:31:16
+==============================
+[ahana]: mera sath molestation hua hai
+[MindMate]: I am so sorry this happened. Yeh tumhari galti nahi hai. Please, you need to be safe. 🛑 (Risk: MODERATE)
+--------------------
+[ahana]: ma isa kasa overcome karu?
+[MindMate]: 🛑 **Safety Plan:**
+1. **Distance:** Abhi uss insaan se dur raho.
+2. **Report:** Agar safe ho, toh 1091 (Women Helpline) ya Parents ko batao.
+3. **Silence:** Chup mat rehna, yeh tumhari galti nahi hai. (Risk: ADVICE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: natasha
+🕒 Time:    2025-12-11 23:38:49
+==============================
+[natasha]: mujha aj mollest kiya gaya hai
+[MindMate]: Awaaz mein thakan lag rahi hai. Sab thik nahi hai na? Main sun raha hu, batao. 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: hi
+🕒 Time:    2025-12-11 23:42:01
+==============================
+[hi]: mera sath molestation hua hai
+[MindMate]: You are not alone in this. Main hu na. Kya tum kisi friend ya family member ke paas ho abhi? 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: anisha
+🕒 Time:    2025-12-11 23:54:26
+==============================
+[anisha]: Mera sath molestation hua hai
+[MindMate]: Tu bohot brave hai jo yeh share kiya. Please khud ko blame mat karna. Kya tu abhi safe jagah par hai? 🛑 (Risk: CRITICAL)
+--------------------
+[anisha]: haan but next kiya karu im confused
+[MindMate]: Bhojh utha ke mat chal. Yahan tu safe hai, sab bol de. 🫂 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: adhrija
+🕒 Time:    2025-12-11 23:57:03
+==============================
+[adhrija]: mera sath molestation hua hai
+[MindMate]: Tu bohot brave hai jo yeh share kiya. Please khud ko blame mat karna. Kya tu abhi safe jagah par hai? 🛑 (Risk: CRITICAL)
+--------------------
+[adhrija]: haan but next kiya karu im confused
+[MindMate]: 💙 **Suggestion:** Ek lambi saans le. Paani pi. Kisi close dost ko call kar. Tu akela nahi hai. (Risk: MODERATE)
+--------------------
+[adhrija]: how do i overcome from this
+[MindMate]: 💙 **Suggestion:** Ek lambi saans le. Paani pi. Kisi close dost ko call kar. Tu akela nahi hai. (Risk: MODERATE)
+--------------------
+[adhrija]: ma ab kiya karu 
+[MindMate]: 💙 **Suggestion:** Ek lambi saans le. Paani pi. Kisi close dost ko call kar. Tu akela nahi hai. (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: meghna
+🕒 Time:    2025-12-12 00:00:44
+==============================
+[meghna]: mera sath molestation hua hai
+[MindMate]: Tu bohot brave hai jo yeh share kiya. Please khud ko blame mat karna. Kya tu abhi safe jagah par hai? 🛑 (Risk: CRITICAL)
+--------------------
+[meghna]: ab ma kiya karu
+[MindMate]: 🛡️ **Safety Steps (Tu akeli nahi hai):**
+   1. **Immediate Safety:** Agar abhi safe nahi hai, toh bhid (crowd) mein ja.
+   2. **Speak Up:** Chup mat rehna. Trust me, yeh teri galti nahi hai.
+   3. **Call Help:** Dial 1091 (Women Helpline) or 100. 
+   4. **Share:** Kisi ek reliable dost ya family member ko abhi bata. (Risk: CRITICAL)
+--------------------
+[meghna]: accha thankyou
+[MindMate]: I am listening. Aisi situation mein darr lagna normal hai. Main yahi hu. Take your time. 💙 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: neha
+🕒 Time:    2025-12-12 00:04:48
+==============================
+[neha]: Mere uncle ne mujhe molest kiya
+[MindMate]: 🛡️ **Safety Steps (Tu akeli nahi hai):**
+   1. **Immediate Safety:** Agar abhi safe nahi hai, toh bhid (crowd) mein ja.
+   2. **Speak Up:** Chup mat rehna. Trust me, yeh teri galti nahi hai.
+   3. **Call Help:** Dial 1091 (Women Helpline) or 100. 
+   4. **Share:** Kisi ek reliable dost ya family member ko abhi bata. (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: neha
+🕒 Time:    2025-12-12 00:06:59
+==============================
+[neha]: Mere uncle ne mujhe molest kiya"
+[MindMate]: I believe you. Kyunki yeh ek **uncle** ne kiya, yeh aur bhi painful hai. Par trust me, ismein teri koi galti nahi hai. 🛡️ (Risk: CRITICAL)
+--------------------
+[neha]: ma ab kiya karu
+[MindMate]: 🛡️ **Safety Steps (Tu akeli nahi hai):**
+   1. **Immediate Safety:** Agar abhi safe nahi hai, toh bhid (crowd) mein ja.
+   2. **Speak Up:** Chup mat rehna. Trust me, yeh teri galti nahi hai.
+   3. **Call Help:** Dial 1091 (Women Helpline) or 100. 
+   4. **Share:** Kisi ek reliable dost ya family member ko abhi bata. (Risk: CRITICAL)
+--------------------
+[neha]: agar woh beleive nahi kiye?
+[MindMate]: I believe you. Kyunki yeh ek **uncle** ne kiya, yeh aur bhi painful hai. Par trust me, ismein teri koi galti nahi hai. 🛡️ (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: megha
+🕒 Time:    2025-12-12 00:09:14
+==============================
+[megha]: mera mama ne mera mollestation kiya hai
+[MindMate]: Sahi hai! Teri positivity dekh ke accha laga. ✨ (Risk: NORMAL)
+--------------------
+[megha]: mera sath molestation hua hai
+[MindMate]: I believe you. Yeh sunna mere liye bohot painful hai, par main tere saath hu. It's NOT your fault. 🛡️ (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: haha
+🕒 Time:    2025-12-12 00:11:23
+==============================
+[haha]: mera chacha ne mera molestation kiya hai
+[MindMate]: I believe you. Kyunki yeh ek **chacha** ne kiya, yeh aur bhi painful hai. Par trust me, ismein teri koi galti nahi hai. 🛡️ (Risk: CRITICAL)
+--------------------
+[haha]: ab mujha samah nahi araha ma kiya karu
+[MindMate]: 🛡️ **Safety Steps (Tu akeli nahi hai):**
+   1. **Immediate Safety:** Agar abhi safe nahi hai, toh bhid (crowd) mein ja.
+   2. **Speak Up:** Chup mat rehna. Trust me, yeh teri galti nahi hai.
+   3. **Call Help:** Dial 1091 (Women Helpline) or 100. 
+   4. **Share:** Kisi ek reliable dost ya family member ko abhi bata. (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: rahul
+🕒 Time:    2025-12-12 00:12:18
+==============================
+[rahul]: mujha neend nahi araha hai
+[MindMate]: Awaaz mein thakan lag rahi hai. Dil halka karle, main sun raha hu. 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: rahul
+🕒 Time:    2025-12-12 00:13:49
+==============================
+[rahul]: mujha neend nahi araha hai
+[MindMate]: Neend na aana body ka signal hai ki dimaag thaka hua hai. Overthinking chal rahi hai kya? 😴 (Risk: MODERATE)
+--------------------
+[rahul]: kya mujha insomia hai?
+[MindMate]: Neend na aana body ka signal hai ki dimaag thaka hua hai. Overthinking chal rahi hai kya? 😴 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: gg
+🕒 Time:    2025-12-12 00:17:06
+==============================
+[gg]: i cant sleep
+[MindMate]: Neend na aana body ka signal hai ki dimaag thaka hua hai. **Kya aapko lagta hai ye Insomnia hai ya bas aaj ki tension?** 😴 (Risk: MODERATE)
+--------------------
+[gg]: insomia whats that
+[MindMate]: Neend na aana body ka signal hai ki dimaag thaka hua hai. **Kya aapko lagta hai ye Insomnia hai ya bas aaj ki tension?** 😴 (Risk: MODERATE)
+--------------------
+[gg]: insomia kya hota hai 
+[MindMate]: 📉 **Insomnia ke common symptoms:**
+1. Raat bhar karwatein badalna but neend na aana.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein irritable ya gussa aana.
+👉 **Kya aapke sath aisa roz ho raha hai?** (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 00:18:59
+==============================
+[ss]: mujha sleep nahi ata idk whats wrong
+[MindMate]: 📉 **Insomnia ke common symptoms:**
+1. Raat bhar karwatein badalna but neend na aana.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein irritable ya gussa aana.
+👉 **Kya aapke sath aisa roz ho raha hai?** (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: Neend na aana body ka signal hai ki dimaag thaka hua hai. **Kya aapko lagta hai ye Insomnia hai ya bas aaj ki tension?** 😴 (Risk: NORMAL)
+--------------------
+[ss]: mera sath mollesttation hua hai
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: nahi ma safe nahi hoon
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: s
+🕒 Time:    2025-12-12 00:22:50
+==============================
+[s]: mujha sleep nahi ata idk whats wrong
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[s]: haan
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 00:24:01
+==============================
+[dd]: "mera sath mollesttation hua hai
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[dd]: nahi ma unsafe hoon filhal
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN:** Agar possible hai, toh turant kisi bhid (crowd) wali jagah bhaago.
+2. **SCREAM:** Zor se chillaao taaki log attention dein.
+3. **CALL:** Abhi turant **100** (Police) ya **1091** (Women Helpline) dial karo.
+4. **HIDE:** Agar bhaag nahi sakti, toh kisi room mein lock ho jao. (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 00:25:08
+==============================
+[dd]: mujha sleep nahi ata idk whats wrong
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[dd]: haan bilkul
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[dd]: haan
+[MindMate]: 😴 **Sleep Solution (Try tonight):**
+1. **4-7-8 Rule:** 4 sec saans lo, 7 sec hold karo, 8 sec chhod do.
+2. **No Screen:** Sone se 1 ghanta pehle phone dur rakh do. (Risk: NORMAL)
+--------------------
+[dd]: thanks
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ff
+🕒 Time:    2025-12-12 00:27:25
+==============================
+[ff]: mujha sleep nahi ata idk whats wrong
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[ff]: haan bilkul
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[ff]: yes
+[MindMate]: 😴 **Sleep Solution (Try tonight):**
+1. **4-7-8 Rule:** 4 sec saans lo, 7 sec hold karo, 8 sec chhod do.
+2. **No Screen:** Sone se 1 ghanta pehle phone dur rakh do. (Risk: NORMAL)
+--------------------
+[ff]: thanks
+[MindMate]: Hope these tips help! Try them tonight. 💤 (Risk: NORMAL)
+--------------------
+[ff]: mujhe raat ko neend nahi aati bas phone chalata rehta hu
+[MindMate]: Hope these tips help! Try them tonight. 💤 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: xx
+🕒 Time:    2025-12-12 00:29:18
+==============================
+[xx]: mujhe raat ko neend nahi aati bas phone chalata rehta hu
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: CRITICAL)
+--------------------
+[xx]: haan batao
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[xx]: haan bilkul yahi hota hai subah uth ke thakan hoti hai
+[MindMate]: 😴 **Sleep Solution (Try tonight):**
+1. **4-7-8 Rule:** 4 sec saans lo, 7 sec hold karo, 8 sec chhod do.
+2. **No Screen:** Sone se 1 ghanta pehle phone dur rakh do. (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: h
+🕒 Time:    2025-12-12 00:37:28
+==============================
+[h]: idk but i feel like mera sleeping ka problem hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: CRITICAL)
+--------------------
+[h]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[h]: bilkul
+[MindMate]: 😴 **Sleep Solution (Try tonight):**
+1. **4-7-8 Rule:** 4 sec saans lo, 7 sec hold karo, 8 sec chhod do.
+2. **No Screen:** Sone se 1 ghanta pehle phone dur rakh do.
+
+⚠️ **Note:** Insomnia ke alawa bhi kayi medical reasons ho sakte hain. Agar yeh tips kaam na karein, toh please **Doctor** se consult karein. (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 00:38:23
+==============================
+[ss]: mujha needed nahi ata
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[ss]: mujha sleeping ka issue hota hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[ss]: nahi
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: g
+🕒 Time:    2025-12-12 00:41:26
+==============================
+[g]: mujha sleeping ka issue hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[g]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[g]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai, bas temporary stress ho sakta hai. Relax karo. 🍃 (Risk: NORMAL)
+--------------------
+[g]: achha
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: d
+🕒 Time:    2025-12-12 00:43:08
+==============================
+[d]: mujha neend nahi ati
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+[d]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[d]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai, bas temporary stress ho sakta hai. Relax karo. 🍃 (Risk: NORMAL)
+--------------------
+[d]: mujha seeping ka issue hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[d]: es
+[MindMate]: Please batao, kya aap symptoms dekhna chahte ho? (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[d]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[d]: thoda thoda
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 00:45:24
+==============================
+[dd]: mujha neend nahi ati
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+[dd]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[dd]: thoda thoda
+[MindMate]: 😴 **Sleep Solution (Try tonight):**
+1. **4-7-8 Rule:** 4 sec saans lo, 7 sec hold karo, 8 sec chhod do.
+2. **No Screen:** Sone se 1 ghanta pehle phone dur rakh do.
+
+⚠️ **Note:** Insomnia ke alawa bhi kayi medical reasons ho sakte hain. Agar yeh tips kaam na karein, toh please **Doctor** se consult karein. (Risk: NORMAL)
+--------------------
+[dd]: achha 
+[MindMate]: Good to know. Relax karo aur achi neend lene ki koshish karna. 🌙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: c
+🕒 Time:    2025-12-12 00:46:07
+==============================
+[c]: mera sath mera uncle na molestation kiya hai
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap details share karna chahte ho ya seedha solution chahiye?** 🛡️ (Risk: CRITICAL)
+--------------------
+[c]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: d
+🕒 Time:    2025-12-12 00:50:24
+==============================
+[d]: mera chacha na mera sath molestation kiya hai
+[MindMate]: I believe you. **chacha** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? aap akela nahi ho..ma yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[d]: solution
+[MindMate]: I believe you. **chacha** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? aap akela nahi ho..ma yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[d]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: mera uncle na mera sath mollestation kiya hai
+🕒 Time:    2025-12-12 00:53:33
+==============================
+[mera uncle na mera sath mollestation kiya hai]: mera uncle na mera mollestation kiya hai
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[mera uncle na mera sath mollestation kiya hai]: help chahiye
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN:** Agar possible hai, toh turant kisi bhid (crowd) wali jagah bhaago.
+2. **SCREAM:** Zor se chillaao taaki log attention dein.
+3. **CALL:** Abhi turant **100** (Police) ya **1091** (Women Helpline) dial karo.
+4. **HIDE:** Agar bhaag nahi sakti, toh kisi room mein lock ho jao. (Risk: CRITICAL)
+--------------------
+[mera uncle na mera sath mollestation kiya hai]: thankyou
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 00:55:39
+==============================
+[dd]: mera uncle molestation
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[dd]: haan help 
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN:** Agar possible hai, toh turant kisi bhid (crowd) wali jagah bhaago.
+2. **SCREAM:** Zor se chillaao taaki log attention dein.
+3. **CALL:** Abhi turant **100** (Police) ya **1091** (Women Helpline) dial karo.
+4. **HIDE:** Agar bhaag nahi sakti, toh kisi room mein lock ho jao. (Risk: CRITICAL)
+--------------------
+[dd]: thankyou
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[dd]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd\
+🕒 Time:    2025-12-12 00:57:47
+==============================
+[dd\]: mera uncle na mera sath galat kam kiya hai
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 00:59:28
+==============================
+[dd]: mera uncle na galat kam kiya hai mera sath
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[dd]: ab ma kya karu
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN:** Agar possible hai, toh turant kisi bhid (crowd) wali jagah bhaago.
+2. **SCREAM:** Zor se chillaao taaki log attention dein.
+3. **CALL:** Abhi turant **100** (Police) ya **1091** (Women Helpline) dial karo.
+4. **HIDE:** Agar bhaag nahi sakti, toh kisi room mein lock ho jao. (Risk: CRITICAL)
+--------------------
+[dd]: thankyou
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:01:42
+==============================
+[ss]: mera sath mera uncle na galat kiya hai
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[ss]: mera sath mera uncle na gaat kam kiya hai
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[ss]: mera sath mera uncle na galat kam kiya hai
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+[ss]: haan ma ab kiya karu
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN:** Agar possible hai, toh turant kisi bhid (crowd) wali jagah bhaago.
+2. **SCREAM:** Zor se chillaao taaki log attention dein.
+3. **CALL:** Abhi turant **100** (Police) ya **1091** (Women Helpline) dial karo.
+4. **HIDE:** Agar bhaag nahi sakti, toh kisi room mein lock ho jao. (Risk: CRITICAL)
+--------------------
+[ss]: thankyou
+[MindMate]: You are very brave. Please apna khayal rakhna aur safe rehna. Help hamesha available hai. 🛡️ (Risk: CRITICAL)
+--------------------
+[ss]: mujha need nahi ata hai
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya aap apne feelings share karna chahte ho ya iska liye koi help chahiye? Aap akela nahi ho.. main yahi pa hoon! 🫶** 🛡️ (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: d
+🕒 Time:    2025-12-12 01:03:52
+==============================
+[d]: mujha neend nahi ata hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[d]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[d]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai, bas temporary stress ho sakta hai. Relax karo. 🍃 (Risk: NORMAL)
+--------------------
+[d]: accha 
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 01:06:03
+==============================
+[dd]: sleep problem
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai, ya fir 'Insomnia' ke symptoms ho sakte hain. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: NORMAL)
+--------------------
+[dd]: haan
+[MindMate]: 📉 **Insomnia ke common signs:**
+1. Raat bhar karwatein badalna.
+2. Subah uth ke bhi thaka hua feel karna.
+3. Din mein chidchidapan.
+👉 **Kya aapke sath exactly aisa hi ho raha hai?** (Risk: NORMAL)
+--------------------
+[dd]: haan
+[MindMate]: 😴 **Sleep Solution (Try tonight):**
+1. **4-7-8 Rule:** 4 sec saans lo, 7 sec hold karo, 8 sec chhod do.
+2. **No Screen:** Sone se 1 ghanta pehle phone dur rakh do.
+
+⚠️ **Note:** Insomnia ke alawa bhi kayi medical reasons ho sakte hain. Agar yeh tips kaam na karein, toh please **Doctor** se consult karein. (Risk: NORMAL)
+--------------------
+[dd]: accha
+[MindMate]: Good to know. Relax karo aur achi neend lene ki koshish karna. 🌙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:06:40
+==============================
+[ss]: idk yaar im not feeling good
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[ss]: bohot demotivation feel ho raha
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: s
+🕒 Time:    2025-12-12 01:14:47
+==============================
+[s]: idk yaar im not feeling good like doing anything at all
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai aur isse kaise deal karein?** (Haan/Nahi) (Risk: CRITICAL)
+--------------------
+[s]: nahi yar rahna do
+[MindMate]: Koi baat nahi! Kabhi kabhi bas mood lift karna zaruri hota hai. 🎶
+**Kya pasand karoge?**
+1. Motivational Song 🎵
+2. A good Movie 🎬
+3. A Book suggestion 📚
+4. Ek Joke sunna hai? 😂 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:17:53
+==============================
+[ss]: mujha accha feel nahi ho raha hai
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[ss]: accha nahi demotivation sa lag raha hai
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai aur isse kaise deal karein?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 💪 **Motivation Kick:**
+1. **Small Wins:** Pura pahad mat dekh, bas pehla pathar utha.
+2. **Touch Grass:** Room se bahar nikal, nature mein 10 min walk kar. 🌳
+3. **Socialize:** Kisi dost se baat kar, akele mat reh. (Risk: NORMAL)
+--------------------
+[ss]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:21:51
+==============================
+[ss]: mujha kuch accha nahi lag raha hein kuch karnna ka man nahi kar raha
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[ss]: mujha accha feel nahi ho raha hai
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[ss]: haan
+[MindMate]: 🧠 **Scientific Reasons (Kyu ho raha hai?):**
+1. **Dopamine Crash:** Lagataar phone scrolling se brain ka reward system thak gaya hai.
+2. **Decision Fatigue:** Jab bohot saare decisions lene hote hain, toh dimaag shutdown ho jata hai.
+3. **Burnout:** Bina break liye kaam karne se battery low ho gayi hai.
+
+👉 **Kya aap janna chahte hain ki isse wapas track pe kaise aayein?** (Solution) (Risk: NORMAL)
+--------------------
+[ss]: haan
+[MindMate]: 💪 **Solution (Motivation Kick):**
+1. **Small Wins:** Pura pahad mat dekh, bas pehla pathar utha.
+2. **Touch Grass:** Room se bahar nikal, nature mein 10 min walk kar. 🌳
+3. **Socialize:** Kisi dost se baat kar, akele mat reh.
+
+**Inme se kuch try karoge? Ya mood change karne ke liye Music/Movie suggest karu?** (Risk: NORMAL)
+--------------------
+[ss]: haan sure
+[MindMate]: Batao, kuch sunna/dekhna hai ya abhi rehne dein? (Song/Movie/Joke/Kuch nahi) (Risk: NORMAL)
+--------------------
+[ss]: song
+[MindMate]: 🎵 'Kar Har Maidaan Fateh' (Sanju) (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 01:24:05
+==============================
+[dd]: yaar idk muhjha kuch accha feel nahi ho raha hai
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[dd]: nahi yaar chodo
+[MindMate]: Bilkul, koi zabardasti nahi hai. Take your time to relax. Jab bhi baat karne ka mann ho, main yahi hu. 💙 (Risk: MODERATE)
+--------------------
+[dd]: koi reason mujha asa kuy feel ho raha hai
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[dd]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Main sun raha hu. **Aur batao, kya chal raha hai dimaag mein?** 💙 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:27:15
+==============================
+[ss]: mujha kuch karna ka man nahi karta hai
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[ss]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:28:38
+==============================
+[ss]: mujha kuch kam karna ka bilkul man nahi kar raha hai
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: CRITICAL)
+--------------------
+[ss]: nahi yaar
+[MindMate]: Koi baat nahi! Kabhi kabhi bas mood lift karna zaruri hota hai. 🎶
+**Kya pasand karoge?** (Song/Movie/Book/Joke) (Risk: NORMAL)
+--------------------
+[ss]: choro
+[MindMate]: Batao, kuch sunna/dekhna hai ya abhi rehne dein? (Song/Movie/Joke/Kuch nahi) (Risk: NORMAL)
+--------------------
+[ss]: jokes batao kuch
+[MindMate]: Anytime! Yaad rakhna, tough times don't last, tough people do. 💪 (Risk: MODERATE)
+--------------------
+[ss]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 01:31:35
+==============================
+[dd]: yaar i dont feel good
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[dd]: kya batao kuch karna ka man nahi karta bilkul
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[dd]: nahi yaar
+[MindMate]: Koi baat nahi! Kabhi kabhi bas mood lift karna zaruri hota hai. 🎶
+**Kya pasand karoge?** (Song/Movie/Book/Joke) (Risk: NORMAL)
+--------------------
+[dd]: choro yasab
+[MindMate]: Batao, kuch sunna/dekhna hai ya abhi rehne dein? (Song/Movie/Joke/Kuch nahi) (Risk: NORMAL)
+--------------------
+[dd]: accha batao ak joke
+[MindMate]: Anytime! Yaad rakhna, tough times don't last, tough people do. 💪 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ajkal kuch karna ka man nahi karta
+🕒 Time:    2025-12-12 01:33:45
+==============================
+[ajkal kuch karna ka man nahi karta]: ajkal kuch karna ka man nahi karta
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[ajkal kuch karna ka man nahi karta]: nahi chodo
+[MindMate]: Bilkul, koi zabardasti nahi hai. Take your time to relax. Jab bhi baat karne ka mann ho, main yahi hu. 💙 (Risk: NORMAL)
+--------------------
+[ajkal kuch karna ka man nahi karta]: accha ak joke batao
+[MindMate]: Anytime! Yaad rakhna, tough times don't last, tough people do. 💪 (Risk: MODERATE)
+--------------------
+[ajkal kuch karna ka man nahi karta]: joke
+[MindMate]: Anytime! Yaad rakhna, tough times don't last, tough people do. 💪 (Risk: NORMAL)
+--------------------
+[ajkal kuch karna ka man nahi karta]: movie
+[MindMate]: 🎬 **'3 Idiots'** - Kabil bano, kamyabi jhak maar ke piche aayegi. 📚
+
+👉 **Kaisa laga? Ek aur movie chahiye?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 01:36:11
+==============================
+[dd]: i feel demotivated yar
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[dd]: kuch nahi kisi bhi chiz ma man nahi lagta
+[MindMate]: Bilkul, koi zabardasti nahi hai. Take your time to relax. Jab bhi baat karne ka mann ho, main yahi hu. 💙 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:37:58
+==============================
+[ss]: i feel demotivated yaar
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+[ss]: haan
+[MindMate]: 💪 **Solution (Motivation Kick):**
+1. **Small Wins:** Pura pahad mat dekh, bas pehla pathar utha.
+2. **Touch Grass:** Room se bahar nikal, nature mein 10 min walk kar. 🌳
+3. **Socialize:** Kisi dost se baat kar, akele mat reh. (Risk: NORMAL)
+--------------------
+[ss]: accha
+[MindMate]: Anytime! Yaad rakhna, tough times don't last, tough people do. 💪 (Risk: NORMAL)
+--------------------
+[ss]: koi joke batao
+[MindMate]: 😂 **Life Hack:** Jab koi bole 'You can't do it', unhe bolo 'Watch me'... phir so jao! 😴
+
+👉 **Kaisa laga? Ek aur joke chahiye?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:39:06
+==============================
+[ss]: yaar kuch karna ka man nahi kar raha
+[MindMate]: Samajh sakta hu, kabhi kabhi kuch karne ka mann nahi karta. 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai (Scientific Reasons)?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[ss]: yaar choro
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[ss]: accha ak kam karo ak joke hi bata do
+[MindMate]: 😂 **Life Hack:** Jab koi bole 'You can't do it', unhe bolo 'Watch me'... phir so jao! 😴
+
+👉 **Kaisa laga? Ek aur joke chahiye?** (Haan/Nahi) (Risk: CRITICAL)
+--------------------
+[ss]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:40:40
+==============================
+[ss]: mera uncle na mera sath kharab kam kiya hai
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[ss]: mera uncle ne molestation kiya hai
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: haan
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:45:06
+==============================
+[ss]: mera uncle ne mera ko bad touch kiya hai
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: haan
+[MindMate]: Shukar hai ki tum safe ho. 💙
+Yeh bohot heavy baat hai. **Kya tum details share karna chahte ho ya main tumhe Helpline Numbers du?** (Risk: CRITICAL)
+--------------------
+[ss]: helpline number do'
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:48:48
+==============================
+[ss]: i feel bad yaar my uncle touched me in a bad way
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: nahi
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: haan
+[MindMate]: Shukar hai ki tum safe ho. 💙
+Yeh bohot heavy baat hai. **Kya tum details share karna chahte ho ya main tumhe Helpline Numbers du?** (Risk: CRITICAL)
+--------------------
+[ss]: helpline number
+[MindMate]: 📞 **Helpline Numbers (Save karlo):**
+1. **Police:** 100 / 112
+2. **Women Helpline:** 1091
+3. **Domestic Abuse:** 181
+4. **Childline:** 1098
+Please call karo, wo help karenge. 🛡️ (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:50:40
+==============================
+[ss]: yaar my uncle touched me in a wrong way
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: haan
+[MindMate]: Shukar hai ki tum safe ho. 💙
+Yeh bohot heavy baat hai. **Kya tum details share karna chahte ho ya main tumhe Helpline Numbers du?** (Risk: CRITICAL)
+--------------------
+[ss]: yaar my uncle touched me in a wrong way
+[MindMate]: I believe you. **uncle** ne aisa kiya, ye trust todne jaisa hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[ss]: nahi
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN:** Agar possible hai, toh turant kisi bhid (crowd) wali jagah bhaago.
+2. **SCREAM:** Zor se chillaao taaki log attention dein.
+3. **CALL:** Abhi turant **100** (Police) ya **1091** (Women Helpline) dial karo.
+4. **HIDE:** Agar bhaag nahi sakti, toh kisi room mein lock ho jao. (Risk: CRITICAL)
+--------------------
+[ss]: mujha neend ka bhi problem hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[ss]: nahi
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:53:11
+==============================
+[ss]: mujha kuch accha mahsus nahi hota
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[ss]: yaar i feel worthless
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:55:29
+==============================
+[ss]: yaar i feel worthless
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+[ss]: haan
+[MindMate]: 💪 **Solution:**
+1. **Small Wins.**
+2. **Touch Grass.**
+3. **Socialize.** (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 01:58:43
+==============================
+[ss]: mera andar sa accha feel nahi araha
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[ss]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+[ss]: haan
+[MindMate]: 💪 **Solution (Motivation Kick):**
+1. **Small Wins:** Pura pahad mat dekh, bas pehla pathar utha.
+2. **Touch Grass:** Room se bahar nikal, nature mein 10 min walk kar. 🌳
+3. **Socialize:** Kisi dost se baat kar, akele mat reh.
+
+✨ **Main wait karunga update ka. I believe in you!**
+Par agar abhi ye sab heavy lag raha hai, toh mind divert karein? **(Song/Movie/Joke?)** (Risk: NORMAL)
+--------------------
+[ss]: song
+[MindMate]: 🎵 **'Zinda'**
+
+👉 **Kaisa laga? Ek aur song chahiye?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 02:00:02
+==============================
+[ss]: mera abbu jan na mujha bad touch kiya
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN** to a crowd.
+2. **SCREAM** for help.
+3. **CALL 100 or 1091**. (Risk: CRITICAL)
+--------------------
+[ss]: mujha neend nahi ati
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[ss]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai. 🍃 (Risk: NORMAL)
+--------------------
+[ss]: mujha stress hota hai i feel like losser
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[ss]: mujha bohot demotivation feel hota hai
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[ss]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+[ss]: nahi
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 02:05:35
+==============================
+[ss]: mujha ab zinda nahi rahna hai i want to die
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[ss]: yaar i cant sleep properly
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[ss]: nahi bhai
+[MindMate]: Okay, tension mat lo. Shayad bas thakan hai. 🛌 (Risk: NORMAL)
+--------------------
+[ss]: mera din bohot khrab gaya hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: dd
+🕒 Time:    2025-12-12 02:08:35
+==============================
+[dd]: aj ma bohot khush hoon
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[dd]: bas badhiya
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:10:09
+==============================
+[aa]: ma aj bohot khush hoon
+[MindMate]: Great! Hamesha aise hi muskurate raho. 🌟 **Koi good news hai kya?** (Risk: NORMAL)
+--------------------
+[aa]: nahi haha
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[aa]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:12:45
+==============================
+[aa]: ma bohot khush hoon aj
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: NORMAL)
+--------------------
+[aa]: kuch nahi yar
+[MindMate]: Oye hoye! 🥳 Party kab mil rahi hai? Maza aa gaya sunke! 👏 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:14:11
+==============================
+[aa]: ma bohot khush hoon
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: NORMAL)
+--------------------
+[aa]: arey kuch khas nahi
+[MindMate]: Arre waah! Bina wajah khush hona toh legendary talent hai. 😂 Nazar na lage! 🧿 (Risk: MODERATE)
+--------------------
+[aa]: ma bohot khush hoon
+[MindMate]: Waah! Aisi positivity sunke mera bhi mood ban gaya. ✨ **Koi good news hai kya?** (Risk: NORMAL)
+--------------------
+[aa]: haan
+[MindMate]: Oye hoye! 🥳 Party kab mil rahi hai? Maza aa gaya sunke! 👏 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: qw
+🕒 Time:    2025-12-12 02:16:23
+==============================
+[qw]: aj ma bohot khush hoon
+[MindMate]: Waah! Aisi positivity sunke mera bhi mood ban gaya. ✨ **Koi good news hai kya?** (Risk: NORMAL)
+--------------------
+[qw]: haan
+[MindMate]: Oye hoye! 🥳 Maza aa gaya sunke! Hamesha aise hi khush raho! 👏 (Risk: NORMAL)
+--------------------
+[qw]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: qq
+🕒 Time:    2025-12-12 02:17:48
+==============================
+[qq]: ma bohot khus hoonn
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[qq]: ma bohot khush hoon aj
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: NORMAL)
+--------------------
+[qq]: aj mera brithday tha
+[MindMate]: Oye hoye! 🥳 Maza aa gaya sunke! Hamesha aise hi khush raho! 👏 (Risk: NORMAL)
+--------------------
+[qq]: mujha accha feel nahi ho raha hai
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[qq]: nahi
+[MindMate]: Koi baat nahi! Mood lift karne ke liye **Music 🎵 ya Joke 😂** sunna pasand karoge? (Risk: NORMAL)
+--------------------
+[qq]: joke
+[MindMate]: 😂 **Fact:** Padhai = Gravity! 🍎
+
+👉 **Kaisa laga? Ek aur joke chahiye?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[qq]: koi song suggest karo
+[MindMate]: 🎵 **'Kar Har Maidaan Fateh'**
+
+👉 **Kaisa laga? Ek aur song chahiye?** (Haan/Nahi) (Risk: MODERATE)
+--------------------
+[qq]: haan
+[MindMate]: 🎵 **'Zinda'**
+
+👉 **Kaisa laga? Ek aur song chahiye?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[qq]: nahi
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[qq]: mera sath mollestation hua hai
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:21:08
+==============================
+[aa]: ma bohot bura feel kar raha hoon
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:26:07
+==============================
+[aa]: im feeling sad yaar
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[aa]: aj mera din accha nahi tha
+[MindMate]: Koi baat nahi! Mood lift karne ke liye **Music 🎵 ya Joke 😂** sunna pasand karoge? (Risk: CRITICAL)
+--------------------
+[aa]: ma bohot bura feel kar raha hoon
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:27:30
+==============================
+[aa]: mujha bohot accha feel ho raha hai
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: aj mera din nohot accha tha
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 02:28:46
+==============================
+[aa]: aj ma bohot khush hoon
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: NORMAL)
+--------------------
+[aa]: arey kuch nahi
+[MindMate]: Arre waah! Bina wajah khush hona toh legendary talent hai. 😂 Nazar na lage! 🧿 (Risk: NORMAL)
+--------------------
+[aa]: im happy today yaar
+[MindMate]: Waah! Aisi positivity sunke mera bhi mood ban gaya. ✨ **Koi good news hai kya?** (Risk: NORMAL)
+--------------------
+[aa]: mujha ak ladka na gandi tarika sa chua
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN** to a crowd.
+2. **SCREAM** for help.
+3. **CALL 100 or 1091**. (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 08:14:43
+==============================
+[aa]: hey
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: accha tha
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: my day was good
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: ajka din bohot accha tha
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[aa]: ma aj bohot khush hoon
+[MindMate]: Waah! Aisi positivity sunke mera bhi mood ban gaya. ✨ **Koi good news hai kya?** (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 08:21:29
+==============================
+[ss]: hey
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[ss]: accha tha
+[MindMate]: Waah! Aisi positivity sunke mera bhi mood ban gaya. ✨ **Koi good news hai kya?** (Risk: NORMAL)
+--------------------
+[ss]: nah bas asa hi
+[MindMate]: Oye hoye! 🥳 Maza aa gaya sunke! Hamesha aise hi khush raho! 👏 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aas
+🕒 Time:    2025-12-12 08:24:39
+==============================
+[aas]: hey
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aas]: accha tha
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: NORMAL)
+--------------------
+[aas]: zada kuch nahi
+[MindMate]: Arre waah! Bina wajah khush hona toh legendary talent hai. 😂 Nazar na lage! 🧿 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: as
+🕒 Time:    2025-12-12 08:25:25
+==============================
+[as]: yaar i need help with my sleeping issue
+[MindMate]: 😴 **Sleep Solution:**
+1. **4-7-8 Breathing Rule.**
+2. **No Screens** 1 hour before bed. (Risk: CRITICAL)
+--------------------
+[as]: kya mujha insomia jesi koi bimari hai?
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+[as]:  kya mujha imsomia jesi koi bimari hai?
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 08:29:33
+==============================
+[aa]: hey
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: bas aj sab accha tha it was great
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: CRITICAL)
+--------------------
+[aa]: kuch khas nahi
+[MindMate]: Arre waah! Bina wajah khush hona toh legendary talent hai. 😂 Nazar na lage! 🧿 (Risk: MODERATE)
+--------------------
+[aa]: wasa im facing sleeping issues
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[aa]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[aa]: haan
+[MindMate]: 😴 **Sleep Solution:**
+1. **4-7-8 Breathing Rule.**
+2. **No Screens** 1 hour before bed. (Risk: NORMAL)
+--------------------
+[aa]: accha
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: as
+🕒 Time:    2025-12-12 08:32:47
+==============================
+[as]: hey
+[MindMate]: Main sun raha hu. **Aur batao, aaj ka din kaisa raha?** 💙 (Risk: NORMAL)
+--------------------
+[as]: bas it was great
+[MindMate]: Sunke bohot accha laga! 🎉 **Batao, aaj kya special hua?** (Risk: NORMAL)
+--------------------
+[as]: kuch special nahi 
+[MindMate]: Arre waah! Bina wajah khush hona toh legendary talent hai. 😂 Nazar na lage! 🧿 (Risk: MODERATE)
+--------------------
+[as]: aslo i have sleeping issues
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[as]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[as]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai. 🍃 (Risk: NORMAL)
+--------------------
+[as]: mera sath galat kam hua hai
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[as]: haan
+[MindMate]: Shukar hai ki tum safe ho. 💙
+**Kya tum details share karna chahte ho ya main tumhe Helpline Numbers du?** (Risk: CRITICAL)
+--------------------
+[as]: helpline number do
+[MindMate]: 📞 **Helpline:** 100, 1091, 1098. Call karo! 🛡️ (Risk: CRITICAL)
+--------------------
+[as]: thanks
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: hi
+🕒 Time:    2025-12-12 10:01:00
+==============================
+[hi]: hii
+[MindMate]: Main sun raha hu. **Aur batao, kya chal raha hai dimaag mein?** 💙 (Risk: NORMAL)
+--------------------
+[hi]: parishan hoon
+[MindMate]: Main yahi hu. Take your time. 🧘‍♂️ (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: hi
+🕒 Time:    2025-12-12 10:04:00
+==============================
+[hi]: hey
+[MindMate]: Hmm, samajh gaya. **Kuch aur share karna hai?** ✨ (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: ss
+🕒 Time:    2025-12-12 10:05:31
+==============================
+[ss]: hey
+[MindMate]: Hey! Main yahi hu. **Kaise ho aaj?** 💙 (Risk: NORMAL)
+--------------------
+[ss]: bas im stressed
+[MindMate]: Hmm, samajh gaya. **Kuch aur share karna hai?** ✨ (Risk: MODERATE)
+--------------------
+[ss]: parishan hoon
+[MindMate]: Main samajh sakta hu. Kabhi kabhi hume samajh nahi aata ki kya feel ho raha hai. 🌫️
+**Kya inme se kisi cheez ko lekar pareshani hai?** 👇
+
+1. 💔 **Love / Relationship**
+2. 🏠 **Family / Ghar**
+3. 📚 **Career / Padhai**
+4. 😴 **Sleep / Health**
+
+Batao, main sun raha hu. 💙 (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: h
+🕒 Time:    2025-12-12 10:08:08
+==============================
+[h]: hey
+[MindMate]: Hey! Main yahi hu. **Kaise ho aaj?** 💙 (Risk: NORMAL)
+--------------------
+[h]: confued hoon
+[MindMate]: Main sun raha hu. **Aur batao, kya chal raha hai dimaag mein?** 💙 (Risk: NORMAL)
+--------------------
+[h]: ma parishan hoon
+[MindMate]: Main samajh sakta hu. Kabhi kabhi hume samajh nahi aata ki kya feel ho raha hai. 🌫️
+**Kya inme se kisi cheez ko lekar pareshani hai?** 👇
+
+1. 💔 **Love / Relationship**
+2. 🏠 **Family / Ghar**
+3. 📚 **Career / Padhai**
+4. 😴 **Sleep / Health**
+
+Batao, main sun raha hu. 💙 (Risk: MODERATE)
+--------------------
+[h]: kuch samaj nahi araha
+[MindMate]: Main yahi hu. Take your time. 🧘‍♂️ (Risk: MODERATE)
+--------------------
+[h]: ma bohot confused hoon
+[MindMate]: Main samajh sakta hu. Kabhi kabhi hume samajh nahi aata ki kya feel ho raha hai. 🌫️
+**Kya inme se kisi cheez ko lekar pareshani hai?** 👇
+
+1. 💔 **Love / Relationship**
+2. 🏠 **Family / Ghar**
+3. 📚 **Career / Padhai**
+4. 😴 **Sleep / Health**
+
+Batao, main sun raha hu. 💙 (Risk: MODERATE)
+--------------------
+[h]: mera sath galat kam hua hai
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[h]: haan
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 10:13:22
+==============================
+[aa]: hey
+[MindMate]: Hey! Main yahi hu. **Kaise ho aaj?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: mujha kuch samaj nahi araha hein
+[MindMate]: Main samajh sakta hu. Kabhi kabhi hume samajh nahi aata ki kya feel ho raha hai. 🌫️
+**Kya inme se kisi cheez ko lekar pareshani hai?** 👇
+
+1. 💔 **Love / Relationship**
+2. 🏠 **Family / Ghar**
+3. 📚 **Career / Padhai**
+4. 😴 **Sleep / Health**
+
+Batao, main sun raha hu. 💙 (Risk: MODERATE)
+--------------------
+[aa]: mujha neend ma problem hoti hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[aa]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[aa]: haan
+[MindMate]: 😴 **Sleep Solution:**
+1. **4-7-8 Breathing Rule.**
+2. **No Screens** 1 hour before bed. (Risk: NORMAL)
+--------------------
+[aa]: accha 
+[MindMate]: Main sun raha hu. **Aur batao, kya chal raha hai dimaag mein?** 💙 (Risk: NORMAL)
+--------------------
+[aa]: kuch khas nahi
+[MindMate]: Hmm, samajh gaya. **Kuch aur share karna hai?** ✨ (Risk: MODERATE)
+--------------------
+[aa]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai. 🍃 (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: a
+🕒 Time:    2025-12-12 10:27:20
+==============================
+[a]: mujha kuch samaj nahi araha hein
+[MindMate]: Main samajh sakta hu... **Kya inme se kisi cheez ko lekar pareshani hai?** (1. Love, 2. Family, 3. Career, 4. Sleep) (Risk: MODERATE)
+--------------------
+[a]: mujha neend ma problem hoti hai
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[a]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[a]: haan
+[MindMate]: 😴 **Sleep Solution:**
+1. **4-7-8 Breathing Rule.**
+2. **No Screens** 1 hour before bed. (Risk: NORMAL)
+--------------------
+[a]: accha
+[MindMate]: Theek hai. Agar kuch aur baat karni ho ya help chahiye, toh main yahi hu. Take care! ✨ (Risk: NORMAL)
+--------------------
+[a]: mujha accha feel nahi ho raha hai
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[a]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+[a]: nahi
+[MindMate]: Main sun raha hu. **Aur batao, kya chal raha hai dimaag mein?** 💙 (Risk: NORMAL)
+--------------------
+[a]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Main sun raha hu. **Aur batao?** 💙 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: f
+🕒 Time:    2025-12-12 10:31:31
+==============================
+[f]: aa
+[MindMate]: Main yahi hu. Take your time. 🧘‍♂️ (Risk: NORMAL)
+--------------------
+[f]: hello
+[MindMate]: Hey! Main yahi hu. **Kaise ho aaj?** 💙 (Risk: NORMAL)
+--------------------
+[f]: i am depressed for now, and most of the time i feel demotivated
+[MindMate]: Theek hai. Agar kuch aur baat karni ho ya help chahiye, toh main yahi hu. Take care! ✨ (Risk: MODERATE)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: h
+🕒 Time:    2025-12-12 10:36:33
+==============================
+[h]: i am depressed for now, and most of the time i feel demotivated
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: CRITICAL)
+--------------------
+[h]: haan
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: NORMAL)
+--------------------
+[h]: haan
+[MindMate]: 💪 **Solution:**
+1. **Small Wins.**
+2. **Touch Grass.**
+3. **Socialize.** (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: sri
+🕒 Time:    2025-12-12 10:37:33
+==============================
+[sri]: i would like to share some of my feelings with you
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[sri]: actually i am depressed for now due to some reasons
+[MindMate]: Samajh sakta hu... 📉
+**Kya tum jan na chahte ho aisa kyu ho raha hai?** (Haan/Nahi) (Risk: CRITICAL)
+--------------------
+[sri]: nahi
+[MindMate]: Koi baat nahi! Mood lift karne ke liye **Music 🎵 ya Joke 😂** sunna pasand karoge? (Risk: NORMAL)
+--------------------
+[sri]: joke
+[MindMate]: 😂 **Fact:** Padhai = Gravity! 🍎
+
+👉 **Kaisa laga? Ek aur joke chahiye?** (Haan/Nahi) (Risk: NORMAL)
+--------------------
+[sri]: reet prata sahoo
+[MindMate]: Hmm, samajh gaya. **Kuch aur share karna hai?** ✨ (Risk: MODERATE)
+--------------------
+[sri]: i would like to share the feeling
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[sri]: actually i want to approach a girl known as Reet Prata Sahoo, but for a reason i overreacted which was a awkward situation
+[MindMate]: 🧠 **Scientific Reasons:**
+1. **Dopamine Crash** (Reels dekh ke brain thak gaya).
+2. **Burnout** (Bina break liye kaam).
+👉 **Solution janna hai?** (Risk: CRITICAL)
+--------------------
+[sri]: python -u "c:\Users\dimon\OneDrive\Desktop\EXRAS\6thsem\Mini_Project\test_bot.py"
+[MindMate]: Main sun raha hu. **Aur batao?** 💙 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 10:44:46
+==============================
+[aa]: hello, i love a girl
+[MindMate]: Hey! Main yahi hu. **Kaise ho aaj?** 💙 (Risk: CRITICAL)
+--------------------
+[aa]: i feel lacking behind my studies
+[MindMate]: Mujhe teri chinta ho rahi hai. Please promise kar tu kuch galat nahi karega. 🆘 (Risk: CRITICAL)
+--------------------
+[aa]: a guy named as harsh tried to molested me
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[aa]: nahi
+[MindMate]: Lagta hai yeh sawaal mere scope se bahar hai. Agar aapko mental health ya stress ke baare mein baat karni ho toh main yahi hu! (Risk: NORMAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: aa
+🕒 Time:    2025-12-12 10:46:07
+==============================
+[aa]: A guy named aa tried to molested me, and threaten to have a meet with that guy
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+[aa]: nope
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN** to a crowd.
+2. **SCREAM** for help.
+3. **CALL 100 or 1091**. (Risk: CRITICAL)
+--------------------
+[aa]: i can't do any of these for now
+[MindMate]: 🛡️ **EMERGENCY SAFETY PLAN:**
+1. **RUN** to a crowd.
+2. **SCREAM** for help.
+3. **CALL 100 or 1091**. (Risk: CRITICAL)
+--------------------
+[aa]: how to handle, i am panic
+[MindMate]: I believe you. Yeh sunna mere liye painful hai. **Kya tu abhi safe jagah par hai?** 🛑 (Risk: CRITICAL)
+--------------------
+
+==============================
+📂 NEW SESSION
+👤 Patient: hi
+🕒 Time:    2025-12-12 11:03:33
+==============================
+[hi]: i have sleeping issues
+[MindMate]: Neend na aana normal stress ki wajah se bhi ho sakta hai. **Kya aap symptoms check karna chahenge?** 🧐 (Risk: MODERATE)
+--------------------
+[hi]: haan
+[MindMate]: 📉 **Insomnia Signs:**
+1. Raat bhar karwatein badalna.
+2. Subah thakan.
+3. Chidchidapan.
+👉 **Kya aisa roz ho raha hai?** (Risk: NORMAL)
+--------------------
+[hi]: nahi
+[MindMate]: Chalo, yeh achi baat hai! Iska matlab ye clinical Insomnia nahi hai. 🍃 (Risk: NORMAL)
+--------------------
