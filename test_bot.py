@@ -14,7 +14,7 @@ os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
 # ==============================================================================
 # 🔑 API CONFIGURATION
 # ==============================================================================
-GOOGLE_API_KEY = "AIzaSyCvBe2rmyKNLHEuUkE3q1WyE7twLIKRrgs" # <--- KEEP YOUR KEY HERE
+GOOGLE_API_KEY = "Axxx" # <--- KEEP YOUR KEY HERE
 
 API_ACTIVE = False
 gen_model = None
